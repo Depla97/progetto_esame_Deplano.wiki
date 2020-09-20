@@ -1,0 +1,5 @@
+## Presentazione del progetto
+Il progetto ha come scopo quello di simulare il controllo di sensori o attuatori da un terminale connesso in rete locale, utilizzando il microcontrollore ESP8266, dotato di periferica per la connessione Wi-Fi, comunicando attraverso 2 diversi protocolli di rete, MQTT e HTTP.
+
+Essendo a livello didattico, sensori e attuatori sono sostituiti da un pulsante e da diodi LED di diversi colori. Modificando opportunamente alcune parti degli sketch messi a disposizione nel repository e configurando opportuni circuiti elettrici, si può adattare questo progetto al controllo di qualsiasi tipo di dispositivo.
+
