@@ -1,5 +1,3 @@
-## Comunicazione con MQTT
-
 Il controllo tramite protocollo MQTT fa uso della modalità "_sta_" del ESP8266, con la quale il dispositivo si connette ad un access point WiFi e diventa un client nella rete locale. Gli viene quindi assegnato un indirizzo IP locale e diventa visibile dai dispositivi della rete a cui si collega.
 In questo caso il dispositivo comunica con un PC, connesso sulla stessa rete WiFi, su cui sarà installato il broker MQTT e che sarà anche quindi l'host dei canali di comunicazione, oltre ad essere il secondo client.
 Per gestire la comunicazione è necessario utilizzare le primitive messe a disposizione dalla libreria `PubSubClient.h`. Di seguito il link al download e alla documentazione della libreria: 
