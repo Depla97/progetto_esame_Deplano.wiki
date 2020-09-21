@@ -60,7 +60,7 @@ Il broker per lo "smistamento" dei messaggi e l'invio/ricezione degli stessi usa
 E' eseguibile da prompt dei comandi, in caso non sia già avviato come servizio, navigando nella cartella di installazione e inviando il comando `mosquitto -v`. _E' possibile avviare una sola istanza alla volta del broker perciò in caso di servizio attivo questo comando restituirà errore._
 Di seguito un esempio del traffico dati sul broker, osservabile real time in chiaro avviandolo sul terminale o eseguito in background dal servizio.
 
-//Immagine Mosquitto
+![](https://i.ibb.co/7RNhT33/mosquitto-debug.png)
 
 
 ## Subscribe e messaggi in arrivo
@@ -136,7 +136,7 @@ void loop()
 
 Per inviare i messaggi dal PC bisogna pubblicarli con mosquitto sul topic gestito con il comando da terminale `mosquitto_pub -h indirizzoHost -t topic -m messaggio`
 
-//immagine Mosquitto_pub
+![](https://i.ibb.co/WnWrr4X/mosquitto-pub.png)
 
 
 ## Publish e messaggi in uscita
@@ -169,7 +169,7 @@ void button()
 ```
 Per ricevere il messaggio sull'altro client è necessario iscriversi al topic button con Mosquitto e rimanere in ascolto col comando `mosquitto_sub -h indirizzoHost -t topic`
 
-//Immagine mosquitto sub e output
+![](https://i.ibb.co/0qkvgTV/mosquitto-sub.png)
 
 ## Gestione dei messaggi e sviluppi futuri
 
