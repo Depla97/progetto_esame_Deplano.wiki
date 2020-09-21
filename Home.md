@@ -8,3 +8,5 @@ Essendo a livello didattico, sensori e attuatori sono sostituiti da un pulsante 
 ### [Microcontrollore e Circuito elettrico](https://github.com/Depla97/progetto_esame_Deplano/wiki/1---Microcontrollore-e-Circuito-elettrico)
 ### [Controllo con HTTP](https://github.com/Depla97/progetto_esame_Deplano/wiki/2---Controllo-con-HTTP)
 ### [Controllo con MQTT](https://github.com/Depla97/progetto_esame_Deplano/wiki/3-Controllo-con-MQTT)
+
+![](https://i.ibb.co/S6TNjC2/immagine-Copertina-ridotta.png)
