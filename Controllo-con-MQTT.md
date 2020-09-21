@@ -132,11 +132,12 @@ void loop()
   button();
 }
 
+```
+
 Per inviare i messaggi dal PC bisogna pubblicarli con mosquitto sul topic gestito con il comando da terminale `mosquitto_pub -h indirizzoHost -t topic -m messaggio`
 
 //immagine Mosquitto_pub
 
-```
 
 ## Publish e messaggi in uscita
 
