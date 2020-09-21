@@ -152,7 +152,7 @@ void ledController(String color, String command)
 
 Nello sketch caricato nella parte di codice sono presenti alcune print di Debug sulla porta seriale che permettono di controllare come effettivamente vengano ricevute le richieste, che sono state utili per progettare il sistema di parsing, di seguito un esempio:
 
-//inserire immagine debug
+![Print di debug sulla porta seriale](https://i.ibb.co/6b3Lbcb/debug-HTTP.png)
 
 ## Possibili sviluppi futuri
 
